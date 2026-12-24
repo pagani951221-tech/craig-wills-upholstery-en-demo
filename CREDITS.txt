@@ -1,0 +1,15 @@
+Photos: free Unsplash License (https://unsplash.com/license). They are stand-ins, not the shop's own work. On the page now: tan-seats and hands.
+img/velvet.jpg  1600x1067  @frontrowsociety_net  https://unsplash.com/photos/iv6lfOSQMrU
+img/worn-sofa.jpg  1600x1200  @enginakyurt  https://unsplash.com/photos/huwfGET8sDo
+img/club-chair.jpg  1131x1700  @guglielmobasile  https://unsplash.com/photos/fupKD-E4GZ0
+img/bench-seat.jpg  1133x1700  @travisj  https://unsplash.com/photos/6xSqi2BNcaQ
+img/red-seat.jpg  1133x1700  @atelierbyvineeth  https://unsplash.com/photos/WX7MdkfX3Yk
+img/tan-seats.jpg  1600x1067  @patrickkonior  https://unsplash.com/photos/EJDU3WSWqFM
+img/hands.jpg  1600x1067  @gghz  https://unsplash.com/photos/0pHj6gdja_k
+img/thread.jpg  1133x1700  @___atmos  https://unsplash.com/photos/c7oXxJncV6o
+
+Lenis 1.3.32 - MIT licence
+Fonts: Caprasimo, Instrument Sans - SIL Open Font License, via Google Fonts
+The armchair (c5.bin, img/c5/, film/, img/first*, img/s1* to s5*, img/foam*, img/end.webp) was modelled, lit, rendered and filmed for this page in Blender 5.2 with the scripts in src/blend/. No outside model, texture, light picture or AI-made picture is used in it.
+three.js 0.187 - MIT licence
+Not used any more, kept from older versions: chair.bin, inside.bin, seat.js, site.js, view.js, core.js, core.css, draw/, src/old/, img/s0*.webp, img/floor*.webp, img/velvet.jpg, worn-sofa*, club-chair.jpg, bench-seat*, red-seat*, thread.jpg, and img/light.webp (made from "Photo Studio Loft Hall" by Poly Haven, CC0, https://polyhaven.com/a/photo_studio_loft_hall).

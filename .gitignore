@@ -1,0 +1,20 @@
+# only what the page loads is in this repository
+shots/
+src/
+draw/
+chair.bin
+inside.bin
+core.css
+core.js
+seat.js
+site.js
+view.js
+img/bench-seat*
+img/club-chair.jpg
+img/floor*
+img/light.webp
+img/red-seat*
+img/s0*
+img/thread.jpg
+img/velvet.jpg
+img/worn-sofa*

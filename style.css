@@ -29,6 +29,7 @@ button:hover,.go:hover{background:#22386199;background:#223861}button:active,.go
 .caps{z-index:2;list-style:none;position:absolute;inset:0;pointer-events:none}
 .caps li{position:absolute;left:var(--g);bottom:max(9vh,48px);width:31vw;opacity:0;visibility:hidden;transform:translateY(18px);transition:opacity .14s,transform .5s cubic-bezier(.2,.8,.2,1),visibility 0s .14s}
 .caps li.on{opacity:1;visibility:visible;transform:none;transition:opacity .34s .12s,transform .55s cubic-bezier(.2,.8,.2,1) .08s,visibility 0s .12s}
+.caps li.late{opacity:0;visibility:hidden;transition:opacity .14s,visibility 0s .14s}
 .caps button,.caps label,.caps input{pointer-events:auto}
 .caps h1{font-size:clamp(3rem,5.15vw,6.6rem);line-height:.97;margin-bottom:.32em}
 .caps h2{font-size:clamp(3rem,5.4vw,6.4rem);line-height:.94;margin-bottom:.24em}

@@ -29,4 +29,4 @@ brown    /                     https://unsplash.com/photos/2icN5otUUOU
 saddle   / @dmytro_nushtaiev / https://unsplash.com/photos/2y9MJ1rmGyE
 squabs   / @iamjensrb        / https://unsplash.com/photos/ytCIoFDsHQw
 helm     / @andriusbudrikas  / https://unsplash.com/photos/foZ12PjHJQA
-They are cropped; plain backgrounds are widened, and some subjects are also used as a cut-out in front of the words or in the drawing one walks through. No AI-generated images.
+They are cropped; plain backgrounds are widened, and some subjects are also used as a cut-out in front of the words or in the drawing one walks through. squabs: business cards painted out. helm: a maker’s emblem painted out. No AI-generated images.

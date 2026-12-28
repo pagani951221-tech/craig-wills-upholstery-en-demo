@@ -34,6 +34,51 @@
 @media(max-aspect-ratio:1/1){.p1{--ih:max(100cqh,166.667cqw)}}
 @media(prefers-reduced-motion:reduce){.pw>.p1 .nm{animation:none}}
 
+/* three effects, only on pages with a wall (.wk) after the pictures. All of it follows the scroll with the browser's own scroll animations, so phones stay smooth.
+   No support for them, or reduced motion: the photo behind the wall is full-screen at once and the cards stand one after the other; nothing is lost.
+   1 the next section comes up over the last picture with a curved top   2 walk into the opening of a wall until the photo behind it fills the screen   3 cards that stack on each other
+   per site: --wall colour of the curve and of the wall's edge, --fl colour under the cards, --c/--w/--m card colour, words, mark, --cr corner */
+.photo .pv.up{height:calc(200vh + var(--n)*64vh);height:calc(200svh + var(--n)*64svh)}
+.wk,.sk{position:relative;z-index:6;background:var(--wall)}.photo .wk{padding:0}.sk{background:var(--fl)}
+.wk{margin-top:-100vh;margin-top:-100svh;view-timeline:--wk block}.sk{view-timeline:--sk block}
+.wka{position:absolute;left:-8%;right:-8%;bottom:calc(100% - 1px);height:34svh;border-radius:50% 50% 0 0/100% 100% 0 0;background:var(--wall);transform:scaleY(0);transform-origin:50% 100%;pointer-events:none}.sk .wka{height:13svh;background:var(--fl)}
+.photo:has(.wk){overflow-x:clip}
+/* 60px more than the screen, below it: no gap when the phone hides its address bar */
+.wkp{position:sticky;top:0;height:calc(100svh + 60px);overflow:clip;--bw:max(100vw,177.78svh);--ar:.5625;--cx:.5;--cy:.5}
+.wki{position:absolute;inset:-7%;transform-origin:calc(50% + (var(--ox) - var(--cx))*var(--bw)) calc(57svh + 4px + (var(--oy) - var(--cy))*var(--bw)*var(--ar))}.wki img{display:block;width:100%;height:100%;max-width:none;object-fit:cover}
+/* the wall is one drawing with a hole in it: 1600 x 900 (.wkL), upright 780 x 1328 (.wkP) */
+.wkw{display:none;position:absolute;left:calc(50% - var(--bw)*var(--cx));top:calc(50svh - var(--bw)*var(--ar)*var(--cy));width:var(--bw);height:calc(var(--bw)*var(--ar));transform-origin:calc(var(--ox)*100%) calc(var(--oy)*100%)}
+.wkw svg{position:absolute;inset:0;width:100%;height:100%;max-width:none;overflow:visible}.wkw img{position:absolute;max-width:none;object-fit:cover}
+.wkc{position:absolute;inset:auto 0 0;display:flex;align-items:center;justify-content:space-between;gap:14px 40px;padding:clamp(14px,3svh,28px) var(--vg) calc(60px + clamp(14px,3svh,28px));background:var(--vb);color:var(--vk)}.photo .wkc h2{margin:0;font-size:clamp(32px,4.4vw,70px);line-height:1.05;color:inherit;text-wrap:balance}.wkc a{flex:none}
+.sk{--t:max(76px,9svh);padding:clamp(36px,6vw,90px) 0 0;color:var(--vk)}.photo .sk>h2{margin:0;padding:0 var(--vg);font-size:clamp(34px,5.2vw,84px);line-height:1.02;color:inherit}
+.sk ol{list-style:none;margin:0;padding:var(--t) var(--vg) 40px;view-timeline:--so block}
+.sk li{position:sticky;top:calc(var(--t) + var(--i)*10px);height:calc(100svh - var(--t) - 70px);margin:0;padding:0}.sk li+li{margin-top:28px}
+.skc{position:relative;height:100%;display:grid;grid-template:minmax(0,1fr)/5fr 7fr;overflow:hidden;border-radius:var(--cr,0px);background:var(--c);color:var(--w,var(--vk));transform-origin:50% 0}
+.skc picture{display:block;position:relative;min-width:0;min-height:0}.skc picture img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover}.skc>div{position:relative;display:flex;flex-direction:column;padding:clamp(18px,3vw,48px)}
+.skc{--fs:clamp(44px,6.4vw,108px)}.skc i{display:block;font-style:normal;font-size:var(--fs);line-height:1;color:var(--m,var(--vk))}.skc i svg{display:block;height:1em;width:auto}.photo .skc h3{margin:auto 0 0;font-size:var(--fs);line-height:1;color:inherit}.photo .skc p{margin:16px 0 0;font-size:clamp(1.13rem,1.5vw,1.45rem);line-height:1.5;max-width:23em;color:inherit;text-wrap:pretty}
+.skc::after{content:"";position:absolute;inset:0;background:#101412;opacity:0;pointer-events:none}
+@media(max-aspect-ratio:1/1){
+  .photo .pv.up{height:calc(200vh + var(--n)*70vh);height:calc(200svh + var(--n)*70svh)}.wka{height:22svh}.sk .wka{height:9svh}
+  .wkp{--bw:max(100vw,58.74svh);--ar:1.70257}
+  .wkc{display:block}.wkc a{margin-top:12px}.photo .wkc h2{font-size:clamp(30px,8.6vw,62px)}
+  .sk ol{padding-inline:14px}.skc{display:flex;flex-direction:column-reverse}.skc picture{flex:1}
+  .skc>div{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:0 14px;padding:16px 20px 22px}.skc{--fs:clamp(36px,10.4vw,76px)}.photo .skc h3{margin:0}.photo .skc p{grid-column:1/3;margin-top:8px}}
+@media(max-height:520px) and (min-aspect-ratio:1/1){.skc{--fs:40px}.skc>div{display:grid;grid-template-columns:auto 1fr;align-content:end;align-items:center;gap:0 14px}.photo .skc h3{margin:0}.photo .skc p{grid-column:1/3;font-size:1rem;line-height:1.4;margin-top:6px}.photo .wkc h2{font-size:28px}}
+@supports(animation-timeline:view()){
+@media(prefers-reduced-motion:no-preference){
+  .wka{animation:wkarc linear both;animation-timeline:--wk;animation-range:entry 0% entry 100%}.sk .wka{animation-timeline:--sk}
+  .wk{--a:0%;--b:74%;--c1:68%;--c2:86%;height:250svh}.wkL{display:block}
+  .wkw{animation:wkwalk cubic-bezier(.5,.06,.85,.62) both,wkgone linear both;animation-timeline:--wk;animation-range:contain var(--a) contain var(--b)}
+  .wki{animation:wkroom var(--re,cubic-bezier(.4,.1,.8,.8)) both;animation-timeline:--wk;animation-range:contain var(--a) contain var(--b)}
+  .wkc{animation:wkcap linear both;animation-timeline:--wk;animation-range:contain var(--c1) contain var(--c2)}
+  .skc,.skc::after{animation:skback linear both;animation-timeline:--so;animation-range:contain calc(var(--i)*33.3% + 4%) contain calc(var(--i)*33.3% + 33%)}.skc::after{animation-name:skdim}.sk li:last-child>.skc,.sk li:last-child>.skc::after{animation:none}}
+@media(prefers-reduced-motion:no-preference) and (max-aspect-ratio:1/1){.wk{height:230svh}.wkL{display:none}.wkP{display:block}}}
+@keyframes wkarc{0%{transform:scaleY(0)}38%{transform:scaleY(1)}100%{transform:scaleY(0)}}
+@keyframes wkwalk{to{transform:scale(var(--kk))}}@keyframes wkroom{from{transform:scale(var(--rs,.88))}}@keyframes wkgone{to{visibility:hidden}}
+@keyframes wkcap{from{transform:translateY(101%);visibility:hidden}to{transform:none;visibility:visible}}
+@keyframes skback{to{transform:scale(.94)}}@keyframes skdim{to{opacity:.3}}
+.wk{--ox:0.5750;--oy:0.4761;--kk:3.34;--rs:0.7;--re:cubic-bezier(.2,.4,.6,1)}@media(max-aspect-ratio:1/1){.wk{--ox:0.5545;--oy:0.5137;--kk:4.34;--rs:0.78;--re:cubic-bezier(.15,.5,.5,1)}}
+
 /* ── Craig Wills: photos */
 body{--vb:#fff;--vk:var(--ink);--vg:var(--g)}
 .photo header{position:absolute;inset:44px 0 auto;background:none;color:var(--hk)}.photo header::before{display:none}
@@ -67,3 +112,14 @@ body{--vb:#fff;--vk:var(--ink);--vg:var(--g)}
 /* picture 1: the name behind the thing in front */
 .p1{--bl:.765;--by:-.094;--s:17.6cqw;--nh:.735;--ht:76px;--po:.2}.n1{--x:calc(50cqw - 2.639*var(--fb))}.n2{--x:calc(50cqw + .177*var(--fb))}
 @media(max-aspect-ratio:1/1){.p1{--by:-.115;--s:35cqw;--nh:1.66;--po:.5}.n1{--x:4.8cqw;--z:.95;--dy:-.95}.n2{--x:6cqw}}
+/* the wall and the cards: each card is a squab with piping and a seam all round, the photo on the left */
+.photo{--wall:#C6DCE9;--fl:#EDF4F8}.photo #work{scroll-margin-top:0}.wkp{background:#17110D}
+.wkc{background:#FBFAF5}.wkc::before{content:"";position:absolute;inset:9px 0 auto;border-top:2px dashed rgba(20,35,63,.34)}
+.skc{--cr:clamp(28px,3.4vw,54px);--c:#FBFAF5;--p:#14233F;--m:#8E2F2B;box-shadow:inset 0 0 0 7px var(--p),inset 0 0 0 9px rgba(20,35,63,.16)}
+.sk li:nth-child(2) .skc{--c:#14233F;--w:#F4F1E6;--p:#E0A52B;--m:#E0A52B}.sk li:nth-child(3) .skc{--c:#E0A52B;--p:#7A4519;--m:#5E3210}.sk li:nth-child(4) .skc{--c:#C6DCE9;--p:#8E2F2B;--m:#8E2F2B}.sk li:nth-child(5) .skc{--c:#FBFAF5;--p:#3A736D;--m:#2C5F5A}
+.skc::before{content:"";position:absolute;inset:17px;border:2px dashed currentColor;border-radius:calc(var(--cr) - 14px);opacity:.42;pointer-events:none}
+.skc picture{overflow:hidden;margin:32px 0 32px 32px;border-radius:calc(var(--cr) - 24px)}
+@media(min-aspect-ratio:1/1){.skc{--fs:clamp(40px,5.1vw,88px);grid-template-columns:minmax(0,7fr) minmax(0,5fr)}.skc>div{order:2;padding:clamp(34px,4vw,62px)}.skc i{font-size:calc(var(--fs)*1.7)}}
+@media(max-aspect-ratio:1/1){.skc picture{margin:25px 25px 0}.skc::before{inset:14px}.skc>div{padding:16px 30px 34px}}
+@media(max-height:520px) and (min-aspect-ratio:1/1){.skc{--fs:36px;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.skc i{font-size:52px}.skc picture{margin:24px 0 24px 24px}.skc::before{inset:13px}.skc>div{padding:26px 34px}}
+@supports(animation-timeline:view()){@media(prefers-reduced-motion:no-preference){.skc,.skc::after{animation-range:contain calc(var(--i)*25% + 3%) contain calc(var(--i)*25% + 25%)}}}

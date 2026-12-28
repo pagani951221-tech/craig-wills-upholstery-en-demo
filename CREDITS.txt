@@ -14,13 +14,19 @@ The armchair (c5.bin, img/c5/, film/, img/first*, img/s1* to s5*, img/foam*, img
 three.js 0.187 - MIT licence
 Not used any more, kept from older versions: chair.bin, inside.bin, seat.js, site.js, view.js, core.js, core.css, draw/, src/old/, img/s0*.webp, img/floor*.webp, img/velvet.jpg, worn-sofa*, club-chair.jpg, bench-seat*, red-seat*, thread.jpg, and img/light.webp (made from "Photo Studio Loft Hall" by Poly Haven, CC0, https://polyhaven.com/a/photo_studio_loft_hall).
 
-Photo version (s-photo.html), photographs in ph/: Unsplash, Unsplash License (https://unsplash.com/license), downloaded 2026-12-25
-cloth   / https://unsplash.com/photos/mPCCiE4vpzQ
-chair   / https://unsplash.com/photos/nZnVdtlJvbw
-chest   / https://unsplash.com/photos/Vfml26Iy4mI
-buttons / https://unsplash.com/photos/3eZe5aH38pc
-colours / https://unsplash.com/photos/044F4kNMrkI
-mustard / https://unsplash.com/photos/Y2k744FA5bg
-carseat / https://unsplash.com/photos/XiUPmqVVcO8
-seat    / https://unsplash.com/photos/WX7MdkfX3Yk
-They are cropped; plain backgrounds are widened, and some subjects are also used as a cut-out in front of the words. No AI-generated images.
+Photo version (s-photo.html), photographs in ph/: Unsplash, Unsplash License (https://unsplash.com/license), downloaded 2026-12-25 and 2026-12-28
+cloth    /                     https://unsplash.com/photos/mPCCiE4vpzQ
+chair    /                     https://unsplash.com/photos/nZnVdtlJvbw
+chest    /                     https://unsplash.com/photos/Vfml26Iy4mI
+buttons  /                     https://unsplash.com/photos/3eZe5aH38pc
+colours  /                     https://unsplash.com/photos/044F4kNMrkI
+mustard  /                     https://unsplash.com/photos/Y2k744FA5bg
+carseat  /                     https://unsplash.com/photos/XiUPmqVVcO8
+seat     /                     https://unsplash.com/photos/WX7MdkfX3Yk
+tanseats / @patrickkonior    / https://unsplash.com/photos/EJDU3WSWqFM
+wing     / @mindspacestudio  / https://unsplash.com/photos/wBvQh1eIgmg
+brown    /                     https://unsplash.com/photos/2icN5otUUOU
+saddle   / @dmytro_nushtaiev / https://unsplash.com/photos/2y9MJ1rmGyE
+squabs   / @iamjensrb        / https://unsplash.com/photos/ytCIoFDsHQw
+helm     / @andriusbudrikas  / https://unsplash.com/photos/foZ12PjHJQA
+They are cropped; plain backgrounds are widened, and some subjects are also used as a cut-out in front of the words or in the drawing one walks through. No AI-generated images.
